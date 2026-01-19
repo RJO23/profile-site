@@ -1,4 +1,4 @@
-# Rhys's Profile Site
+# Rhys' Profile Site
 
 ## 👋 Introduction
 Hi there! I'm currently training to become a **Data Analytics Engineer**. This repository serves as a hub for my progress and project links.
@@ -20,3 +20,4 @@ Hi there! I'm currently training to become a **Data Analytics Engineer**. This r
 | Terminal | ⭐⭐⭐ |
 | Git | ⭐⭐⭐️ |
 | VS Code | ⭐⭐ |
+
